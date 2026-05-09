@@ -1,0 +1,21 @@
+# 填写必要的生图信息
+MODE=edit
+MODEL=gpt-image-2
+BASE_URL=http://中转站地址/v1
+
+# gpt-image-2 生图尺寸: 2048x1152, 3840x2160
+SIZE=2048x1152
+QUALITY=high
+
+# Optional. For edit mode, set one local image path, or comma-separate multiple paths.
+# Leave blank to let the script create a temporary 16:9 seed image.
+INPUT_IMAGE=
+
+# 输出图片的信息
+OUTPUT_DIR=assets
+OUTPUT_PREFIX=nba_girl
+OUTPUT_FORMAT=png
+
+# 生图的提示词
+PROMPT:
+ESPN NBA 直播电视转播的一个截图。镜头切到观众席——一位20多岁的绝美亚洲女性，长黑发，五官完美，身材惊艳，穿着紧身低胸上衣，坐在场边。她自然微笑，并不知道自己被镜头捕捉。完整的ESPN转播叠加层：比分虫、网络标志水印、16:9宽高比。这张图像看起来完全像真实的电视截图——转播色彩分级、轻微压缩伪影、交错噪点。
